@@ -54,4 +54,4 @@ Projects will be added as they are documented.
 
 ## 📬 Let's Connect
 
-GitHub: https://github.com/0xIdriss
+LinkedIn : www.linkedin.com/in/idriss-silebo1
