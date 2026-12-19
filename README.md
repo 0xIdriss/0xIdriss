@@ -1,16 +1,57 @@
 ## Hi there 👋
 
-<!--
-**0xIdriss/0xIdriss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Computer Science Graduate | Systems, Networks & Security
 
-Here are some ideas to get you started:
+I'm passionate about cybersecurity, network security,
+and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building practical projects, exploring security
+technologies, and continuously developing my technical skills.
+
+## 🔍 Areas of Interest
+
+- 🔐 Cybersecurity & Network Security
+- 🛡️ Security Operations (SOC)
+- 🐧 Linux & System Administration
+- 🌐 Networking & Infrastructure
+- 💻 Software Development
+- 🔎 Ethical Hacking & Penetration Testing
+
+## 🛠️ Tools & Technologies
+
+**Operating Systems**
+- Linux (Kali Linux, Parrot OS)
+- Windows
+
+**Networking & Security**
+- Wireshark
+- Nmap
+- Burp Suite
+- Metasploit
+
+**Development**
+- JavaScript
+- Python
+- HTML & CSS
+- Git & GitHub
+
+**Virtualization**
+- VMware Workstation
+
+## 📂 Featured Projects
+
+I use this space to document my practical learning,
+technical experiments, and cybersecurity projects.
+
+Projects will be added as they are documented.
+
+## 🎯 Current Goals
+
+- Strengthen my cybersecurity expertise
+- Develop practical security projects
+- Improve my programming skills
+- Build a professional technical portfolio
+
+## 📬 Let's Connect
+
+GitHub: https://github.com/0xIdriss
